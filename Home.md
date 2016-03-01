@@ -1,3 +1,3 @@
 Welcome to the forms-constructor wiki!
 
-***See menu on the right --->>***
+***See menu on the right --->***
