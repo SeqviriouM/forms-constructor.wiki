@@ -49,4 +49,5 @@ State {
 currentComponentId contains id of current editing component. If we aren't editing any component then it equals -1 that meaning parent form component.
 
 **currentControl**
+
 currentControl contains current editing control. It depends on currentComponentId.
